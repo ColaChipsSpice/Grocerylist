@@ -1,10 +1,9 @@
 grocery = []
 
 while True:
-    item=input("What do you want to buy? (Type 'end' to end)")
-
+    item=input("What do you want? (type 'end' to finish)")
     if item.lower() == "end":
-        break  
+        break
     grocery.append(item)
 
-print("Your grocery list ", grocery )
+print ("Your grocery list:", grocery)
